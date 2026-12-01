@@ -10,6 +10,7 @@
 
 	<properties>
       <sonar.java.source>17</sonar.java.source>
+      <java.version>17</java.version>
 	</properties>
 	
 	<dependencies>
