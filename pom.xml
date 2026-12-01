@@ -7,6 +7,11 @@
 	<groupId>org.sonarsource.java</groupId>
 	<artifactId>java-method-extractor</artifactId>
 	<version>1.0</version>
+
+	<properties>
+      <sonar.java.source>17</sonar.java.source>
+	</properties>
+	
 	<dependencies>
 <!--	Sonar repackaging of ECJ https://github.com/SonarSource/sonar-java-jdt	-->
 		<dependency>
